@@ -1,0 +1,11 @@
+*.apkg
+tools/out/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+# Claim drafting about your own inventions stays out of a public repo:
+# publishing it starts the one-year patent clock.
+**/claim-drafting/
+**/*claim*draft*
